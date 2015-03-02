@@ -1,0 +1,1 @@
+GNU/GPL V3. For any further information: javvgomez _at_ gmail.com
