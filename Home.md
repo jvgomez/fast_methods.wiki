@@ -4,6 +4,7 @@ I used to think that those people who claim "The best documentation is the code 
 We are completely open to criticism, suggerences, and contributions!
 
 ## How to get the maximum from this documentation
+- [API Documentation](html/index.html): API reference documentation generated with Doxygen.
 
 ## Software design
 
