@@ -4,8 +4,8 @@ I used to think that those people who claim "The best documentation is the code 
 We are completely open to criticism, suggerences, and contributions!
 
 ## How to get the maximum from this documentation
+There are many sources for documentation:
+- [Main README](https://github.com/jvgomez/fastmarching/blob/master/README.md): Contains the most basic information.
+- This wiki.
 - [API Documentation](html/index.html): API reference documentation generated with Doxygen.
-
-## Software design
-
-## Benchmark capabilities
+- The source code itself.
